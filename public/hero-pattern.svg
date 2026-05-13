@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+  <defs>
+    <pattern id="dotGrid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <circle cx="30" cy="30" r="1" fill="#111111" opacity="0.03"/>
+    </pattern>
+  </defs>
+  <rect width="60" height="60" fill="url(#dotGrid)"/>
+</svg>

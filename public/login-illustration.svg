@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <g fill="none" stroke="#48babb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="120" y="100" width="160" height="110" rx="10" fill="white" stroke="#48babb"/>
+    <rect x="130" y="110" width="140" height="80" rx="4" fill="#F5F5F5" stroke="#D1D5DB" stroke-width="1.5"/>
+    <path d="M100 210 L300 210 L310 240 L90 240 Z" fill="white" stroke="#48babb"/>
+    <line x1="200" y1="240" x2="200" y2="260" stroke="#48babb"/>
+    <rect x="170" y="260" width="60" height="6" rx="3" fill="#E8F6F6" stroke="#48babb" stroke-width="1.5"/>
+    <path d="M150 135 L160 145 L180 125" stroke="#48babb" stroke-width="3"/>
+    <circle cx="260" cy="140" r="18" fill="#E8F6F6" stroke="#48babb" stroke-width="2"/>
+    <circle cx="260" cy="140" r="8" fill="white" stroke="#48babb" stroke-width="1.5"/>
+    <circle cx="260" cy="140" r="3" fill="#48babb" stroke="none"/>
+    <line x1="260" y1="110" x2="260" y2="95" stroke="#48babb" stroke-width="2"/>
+    <polygon points="254,85 266,85 260,97" fill="#E8F6F6" stroke="#48babb" stroke-width="1.5"/>
+    <circle cx="90" cy="120" r="16" fill="#E8F6F6" stroke="#48babb" stroke-width="2"/>
+    <line x1="90" y1="108" x2="90" y2="132" stroke="#48babb" stroke-width="2"/>
+    <line x1="78" y1="120" x2="102" y2="120" stroke="#48babb" stroke-width="2"/>
+    <line x1="320" y1="180" x2="335" y2="165" stroke="#48babb" stroke-width="2"/>
+    <circle cx="345" cy="155" r="12" fill="#E8F6F6" stroke="#48babb" stroke-width="2"/>
+    <line x1="339" y1="149" x2="351" y2="161" stroke="#48babb" stroke-width="2"/>
+    <line x1="351" y1="149" x2="339" y2="161" stroke="#48babb" stroke-width="2"/>
+  </g>
+  <g fill="#48babb" stroke="none">
+    <circle cx="180" cy="85" r="4" opacity="0.3"/>
+    <circle cx="140" cy="95" r="3" opacity="0.2"/>
+    <circle cx="300" cy="200" r="4" opacity="0.2"/>
+    <circle cx="110" cy="180" r="3" opacity="0.25"/>
+    <circle cx="330" cy="120" r="3" opacity="0.2"/>
+    <circle cx="310" cy="90" r="4" opacity="0.15"/>
+    <circle cx="85" cy="165" r="3" opacity="0.2"/>
+    <circle cx="295" cy="250" r="3" opacity="0.15"/>
+  </g>
+</svg>
